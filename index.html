@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Liar — 创作者。认真创作，偶尔开个好玩的玩笑。">
+  <title>Liar — Creator, seriously playful.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Liar 首页">
+      <span class="brand-mark">L</span>
+      <span>LIAR®</span>
+    </a>
+    <nav aria-label="主导航">
+      <a href="#about">档案</a>
+      <a href="#work">作品</a>
+      <a href="#process">方法</a>
+      <a href="#contact">联系</a>
+    </nav>
+    <button class="truth-switch" id="truthSwitch" type="button" aria-pressed="false">
+      <span class="switch-light"></span>
+      <span class="switch-copy">玩笑模式</span>
+    </button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-kicker reveal">PERSONAL ARCHIVE / 2026</div>
+      <div class="hero-main">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">你好，我暂时叫</p>
+          <h1 class="hero-title reveal" aria-label="Liar">
+            <span>L</span><span>I</span><span>A</span><span>R</span><i>.</i>
+          </h1>
+          <div class="hero-bottom reveal">
+            <p class="hero-intro">认真创造，友善地开玩笑，<br>让故事最后落在快乐上。</p>
+            <a class="round-link" href="#about" aria-label="继续向下">
+              <span>ENTER</span>
+              <b>↘</b>
+            </a>
+          </div>
+        </div>
+        <div class="identity-card creator-card reveal" data-tilt>
+          <div class="card-top"><span>CREATOR'S NOTE</span><span>NO. 0001</span></div>
+          <div class="card-type"><span>PLAY</span><span>MAKE</span><span>REPEAT</span></div>
+          <div class="card-rule"></div>
+          <div class="card-meta">
+            <span>NAME</span><strong>LIAR</strong>
+            <span>ROLE</span><strong class="status-word">CREATOR</strong>
+          </div>
+          <div class="stamp">MAKE THEM<br>SMILE</div>
+        </div>
+      </div>
+      <div class="scroll-note">SCROLL TO VERIFY <span>↓</span></div>
+    </section>
+
+    <section class="manifesto" id="about">
+      <div class="section-label reveal"><span>01</span> / SELF PORTRAIT</div>
+      <div class="manifesto-grid">
+        <h2 class="reveal">叫 Liar，<br>但不是骗子。</h2>
+        <div class="statement reveal">
+          <p class="big-statement truth-copy">我是一个创作者。Liar 来自我喜欢的角色和他的潇洒，也来自生活里那些无伤大雅、最终让双方都笑起来的小玩笑。</p>
+          <p class="annotation">底线很简单：玩笑可以制造反差，但创作与合作始终认真。点击右上角，看看另一个版本。</p>
+        </div>
+      </div>
+      <div class="facts reveal">
+        <div><span>身份</span><strong class="place-copy">创作者 / Liar</strong></div>
+        <div><span>正在做</span><strong>Afterzero</strong></div>
+        <div><span>相信</span><strong class="belief-copy">快乐值得被认真设计</strong></div>
+        <div><span>原则</span><strong>玩笑友善，合作靠谱</strong></div>
+      </div>
+    </section>
+
+    <section class="works" id="work">
+      <div class="section-label reveal"><span>02</span> / SELECTED EVIDENCE</div>
+      <div class="works-heading reveal">
+        <h2>一些证据</h2>
+        <p>三个正在构成我的真实项目：一个霓虹世界、一件正在生长的新作，以及一次把“如实”变成视觉叙事的表达。</p>
+      </div>
+      <div class="project-list">
+        <a class="project reveal" href="#project-neon">
+          <span class="project-index">01</span>
+          <div><h3>霓虹星痕</h3><p>NEON STAR TRACE / 创作项目</p></div>
+          <div class="project-visual project-thumb"><img src="assets/neon-star-trace.png" alt="霓虹星痕游戏画面"></div>
+          <span class="project-arrow">↗</span>
+        </a>
+        <a class="project reveal" href="#project-afterzero">
+          <span class="project-index">02</span>
+          <div><h3>AFTERZERO</h3><p>进行中 / 与 GPT 共创</p></div>
+          <div class="project-visual project-thumb"><img src="assets/afterzero.png" alt="Afterzero 角色与广播工作室场景"></div>
+          <span class="project-arrow">↗</span>
+        </a>
+        <a class="project reveal" href="#project-truth">
+          <span class="project-index">03</span>
+          <div><h3>如实所现</h3><p>视觉叙事 / PRESENTATION</p></div>
+          <div class="project-visual project-thumb"><img src="assets/truth-reframed.png" alt="如实所现改编演示文稿缩略图"></div>
+          <span class="project-arrow">↗</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="case-studies" aria-label="项目详情">
+      <article class="case reveal" id="project-neon">
+        <div class="case-number">PROJECT / 01</div>
+        <div class="case-image"><img src="assets/neon-star-trace.png" alt="霓虹星痕游戏界面"></div>
+        <div class="case-copy">
+          <div><span class="case-tag">GAME · NEON · ACTION</span><h3>霓虹星痕</h3></div>
+          <div class="case-detail"><p>一款赛博风格的肉鸽小游戏。我负责整体审美与玩法方向，并根据最初一批玩家的真实反馈持续调整，最终把它迭代成现在的样子。</p><div class="role-line"><span>MY ROLE</span><strong>审美 · 玩法 · 玩家反馈迭代</strong></div><a class="case-link" href="https://neon-startrail-game.memily7.chatgpt.site/?v=12" target="_blank" rel="noreferrer">立即试玩 <span>↗</span></a></div>
+        </div>
+      </article>
+
+      <article class="case case-reverse reveal" id="project-afterzero">
+        <div class="case-number">PROJECT / 02 · IN PROGRESS</div>
+        <div class="case-image"><img src="assets/afterzero.png" alt="Afterzero 广播工作室角色场景"></div>
+        <div class="case-copy">
+          <div><span class="case-tag">STORY · WORLD · GPT COLLABORATION</span><h3>Afterzero</h3></div>
+          <div class="case-detail"><p>一款仍在迭代的视觉小说类游戏。人物、空间与声音在广播工作室里交汇；我借助 GPT 推进设定和表达，让选择、关系与叙事逐渐拥有自己的温度。</p><div class="role-line"><span>STATUS</span><strong>V4 · 持续迭代中</strong></div></div>
+        </div>
+      </article>
+
+      <article class="case reveal" id="project-truth">
+        <div class="case-number">PROJECT / 03</div>
+        <div class="case-image case-image-light"><img src="assets/truth-reframed.png" alt="如实所现改编完整页面概览"></div>
+        <div class="case-copy">
+          <div><span class="case-tag">PRESENTATION · EDITORIAL · THINKING</span><h3>如实所现 · 改编</h3></div>
+          <div class="case-detail"><p>灵感来自树林里分享的一本书。我保留了它关于事实与观看的思考，并创新了表达形式：从“你真的看见了世界吗”出发，沿着事实、解释、叙事、身份与行为展开一场视觉推演。</p><div class="role-line"><span>MY PART</span><strong>内容改编 · 表达形式创新 · 视觉叙事</strong></div></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="process" id="process">
+      <div class="section-label reveal"><span>03</span> / HOW I CREATE</div>
+      <div class="process-head reveal">
+        <h2>不是风格，<br>是方法。</h2>
+        <p>我喜欢从一个有点奇怪的问题开始，然后让它经过游戏、故事、视觉和技术，长成能够被别人感受到的东西。</p>
+      </div>
+      <div class="process-steps">
+        <div class="step reveal"><span>01</span><h3>捕捉</h3><p>先记住那个让人停顿一下的念头。</p></div>
+        <div class="step reveal"><span>02</span><h3>拆开</h3><p>理解它为什么有趣，它真正想说什么。</p></div>
+        <div class="step reveal"><span>03</span><h3>重组</h3><p>找到最适合它的媒介、节奏与形式。</p></div>
+        <div class="step reveal"><span>04</span><h3>让它发生</h3><p>做出来，分享出去，再继续修正。</p></div>
+      </div>
+    </section>
+
+    <section class="timeline" id="timeline">
+      <div class="section-label reveal"><span>04</span> / ORIGIN LOG</div>
+      <div class="timeline-head reveal"><h2>一切发生得<br>很快。</h2><p>这不是一份修饰过的履历，而是一段仍在进行的创作记录。起点不完美，但每一次完成都会成为下一次的证据。</p></div>
+      <div class="timeline-list">
+        <article class="timeline-item reveal">
+          <time>2026.07.15 · DAY</time><div class="timeline-dot"></div><div><span>THE FIRST SIGNAL</span><h3>夏末信号</h3><p>第一次进行游戏创作。制作还不够成熟，但它把“我也许可以做游戏”变成了真实发生过的事。</p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2026.07.15 · 23:00</time><div class="timeline-dot"></div><div><span>START</span><h3>霓虹星痕启动</h3><p>从审美和玩法出发，在第一批玩家的意见中快速寻找真正有效的体验。</p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2026.07.16 · 19:00</time><div class="timeline-dot"></div><div><span>NEW WORLD</span><h3>Afterzero 启动</h3><p>视觉小说类游戏开始制作。故事、角色和世界观同步生长，目前推进至 V4。</p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <time>2026.07.16 · 21:00</time><div class="timeline-dot"></div><div><span>SHIP</span><h3>霓虹星痕完成</h3><p>从启动到完成约 22 小时。一次紧凑的创作冲刺，也是第一次真正把玩家反馈写进作品。</p></div>
+        </article>
+        <article class="timeline-item timeline-now reveal">
+          <time>NOW · V4</time><div class="timeline-dot"></div><div><span>IN PROGRESS</span><h3>继续迭代</h3><p>Afterzero 仍在发生。这个时间点之后的内容，等待下一次更新。</p></div>
+        </article>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div>LIAR — CREATOR — SERIOUS WORK — PLAYFUL SOUL — LIAR — CREATOR — SERIOUS WORK — PLAYFUL SOUL —</div></div>
+
+    <section class="quote-section">
+      <p class="quote-mark reveal">“</p>
+      <blockquote class="reveal">名字是个玩笑，<br>作品不是。</blockquote>
+      <p class="signature reveal">— LIAR, SERIOUSLY PLAYFUL</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="section-label reveal"><span>05</span> / MAKE CONTACT</div>
+      <div class="contact-main">
+        <h2 class="reveal">可以笑。<br><em>也可以合作。</em></h2>
+        <div class="contact-side reveal">
+          <p>如果你有一个奇怪的想法、一件值得认真完成的事，或者只是想聊聊创作——</p>
+          <a class="mail-link" href="mailto:3422870665@qq.com">3422870665@QQ.COM <span>↗</span></a>
+          <button class="wechat-link" type="button" data-copy="Evenotto4545"><span>WECHAT</span><strong>Evenotto4545</strong><b>复制</b></button>
+          <p class="replace-note contact-feedback" aria-live="polite">邮箱适合正式合作，微信适合直接聊聊。</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">LIAR<span>®</span></div>
+    <div class="footer-meta"><span>SERIOUS WORK. PLAYFUL SOUL.</span><span>© 2026</span></div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
